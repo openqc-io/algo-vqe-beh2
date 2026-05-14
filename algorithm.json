@@ -1,0 +1,42 @@
+{
+  "slug": "vqe-beh2",
+  "name": "VQE - Beryllium Hydride (BeH2) Ground State",
+  "version": "1.0.0",
+  "author": "openqc-team",
+  "license": "Apache-2.0",
+  "description": "Find the ground state energy of beryllium hydride (BeH2) using the Variational Quantum Eigensolver. Uses a 6-qubit parity-mapped Hamiltonian with 15 representative Pauli terms from the STO-3G basis at ~1.3 A bond length. Demonstrates VQE scaling from 2 qubits (H2) to 4 qubits (LiH) to 6 qubits (BeH2). The full Hamiltonian has 164 terms (Kandala et al., Nature 549, 242, 2017).",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
+  "industries": [
+    "chemistry"
+  ],
+  "techniques": [
+    "vqe"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "vqa",
+  "qubit_count": 6,
+  "tags": [
+    "vqe",
+    "chemistry",
+    "molecular",
+    "beryllium-hydride",
+    "variational",
+    "intermediate"
+  ],
+  "metadata": {
+    "complexity_classical": "Exact diagonalization: O(2^n) for n qubits",
+    "complexity_quantum": "O(poly(n)) per VQE iteration",
+    "year_introduced": 2017,
+    "references": [
+      "https://www.nature.com/articles/nature23879",
+      "https://arxiv.org/abs/1704.05018"
+    ]
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
+}
